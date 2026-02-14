@@ -250,4 +250,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ---
 
-**Star ⭐ this repo if you find it helpful!**# E-commerce-Backend-with-Microservices.
+**Star ⭐ this repo if you find it helpful!**
